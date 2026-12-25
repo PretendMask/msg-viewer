@@ -1,0 +1,23 @@
+From: Yuki Sato <user1@example.com>
+To: Kenji Suzuki <reader1@example.com>
+Subject: Re: help translating htmllint?
+Date: Wed, 24 Nov 1999 17:43:23 -0000
+Message-ID: <sample-japan-1@example.com>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+At Wed, 24 Nov 1999 11:33:09 -0500,
+Raul Miller <contact@example.com> wrote:
+> Since I've not received any responses to my earlier letter, I'm guessing
+> that I'm asking for too much.  But, perhaps someone could tell me what
+> the following means?
+Yes, htmllint has too much statements to be translated :)
+> view1.html を HTML2.0 としてチェックします。
+> 372個のエラーがありました。このHTMLは -173点です。タグが 25種類 277組使われています。
+Hmm,
+ Check view1.html as HTML2.0 file.
+ Found 372 errors. This HTML got -173 points. 25 kinds and 277 pairs of tags
+ are used.
+Regards,
+Fumitoshi UKAI

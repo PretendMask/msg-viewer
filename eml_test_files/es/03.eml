@@ -1,0 +1,43 @@
+From: Lucia Gomez <user3@example.com>
+To: Carlos Ruiz <reader3@example.com>
+Cc: cc-list@example.com
+Subject: Re: Mensajes de error del kernel...
+Date: Tue, 21 Apr 1998 11:29:23 -0000
+Message-ID: <sample-es-3@example.com>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+On Tue, Apr 21, 1998 at 01:07:05PM +0200, Ignacio M=C3=A1s Ivars wrote:
+> Por cierto, voy a aprovechar para consultaros otra cosa con la que tengo mis
+> dudas... Normalmente es el administrador del sistema el que se encarga de
+> limpiar todos los ficheros de /var/log/ de vez en cuando, pero cotillenado =
+en
+> /etc/cron*/ he visto que se llama a 'savelog' de vez en cuando. Lo que pasa=
+ es
+> que veo que mis ficheros de log no dejan de crecer... =C2=BFHay alguna mane=
+ra de
+> definir el tama=C3=B1o m=C3=A1ximo de los ficheros de log, o hay que hacerl=
+o a mano y
+> borrarlos de vez en cuando? =C2=BFSe puede automatizar de alguna manera?
+Los ficheros en /etc/cron* se ejecutan peri=C3=B3dicamente, siempre que dejes=
+ la
+m=C3=A1quina encendida todos los d=C3=ADas entre las 6:30 y las 7 de la ma=C3=
+=B1ana,
+aprox. (los horarios y la periodicidad se definen en el fichero
+/etc/crontab ). Si normalmente apagas la m=C3=A1quina cuando terminas de
+trabajar, te interesa instalar el paquete "anacron", que se encargar=C3=A1 de
+hacerlo cuando la vuelvas a encender.
+El savelog lo que hace es crear un "pila" de ficheros, de forma que
+guarda los N =C3=BAltimos. Usualmente cada vez que se ejecuta, coge el fichero
+correspondiente "fulanito" y lo llama fulanito.0, al anterior fulanito.0
+lo llama fulanito.1 y lo comprime, al anterior fulanito.1.gz lo llama
+fulanito.2.gz, y as=C3=AD hasta el anterior fulanito.N.gz, que simplemente lo
+borra. Puedes definir el valor de N, si quieres que comprima o no y otros
+aspectos (para m=C3=A1s info "man savelog").
+	Saludos,
+--
+Enrique Zanardi						   contact@example.com
+--
+To UNSUBSCRIBE, email to contact@example.com
+with a subject of "unsubscribe". Trouble? Contact contact@example.com

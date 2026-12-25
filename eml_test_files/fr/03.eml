@@ -1,0 +1,42 @@
+From: Camille Laurent <user3@example.com>
+To: Julien Moreau <reader3@example.com>
+Cc: cc-list@example.com
+Subject: Re: Liste des paquets
+Date: Mon, 25 Aug 1997 20:50:31 -0000
+Message-ID: <sample-fr-3@example.com>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+**Le 25 Aug, CM (Christian Marillat) =C3=A9crivait:
+CM> CLB> format STDOUT_TOP =3D
+CM> CLB> Sect   Pri Name            Version    Av Version Description
+CM> CLB> =3D=3D=3D=3D=3D=3D-=3D=3D=3D-=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D-=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D-=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D-
+CM> CLB> =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D=3D=3D=3D=3D=3D=3D=3D ..
+CM>
+CM>Ne devrait-il pas y avoir un seul point au lieu de deux ?
+Dans mon courrier il n'y avait qu'un seul point, mais c'est un probl=C3=A8me
+de moulinette =C3=A0 mon avis... Le courrier passe par plusieurs filtres
+qui ont certainement rajout=C3=A9 un point. C'est amusant parce qu'au
+retour chez moi il y avait quatre points ;-) et non deux!
+CM> CLB> while (($name, $p) =3D each %package) {write("STDOUT");}
+CM>
+CM>Je voudrais ajouter une =C3=A9valuation entre 'version' et 'a-version', ma=
+is
+CM>apr=C3=A8s pas mal de manip je n'y suis pas arriv=C3=A9 :((
+CM>
+CM>ex:
+CM>
+CM> while (($name, $p) =3D each %package);
+CM> if($version <> $a-version) {write("STDOUT");}
+write("STDOUT") if ($p->{'version'} ne $p->{'a-version'});
+--
+       		Christophe Le Bars - contact@example.com
+1000110101011100101011000110101011100101010001101010111001010101000110
+           Utilisez Debian! - http://www.teaser.fr/~clebars
+--
+TO UNSUBSCRIBE FROM THIS MAILING LIST: e-mail the word "unsubscribe" to
+contact@example.com .
+Trouble?  e-mail to contact@example.com .

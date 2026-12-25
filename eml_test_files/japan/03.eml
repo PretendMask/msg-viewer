@@ -1,0 +1,59 @@
+From: Yuki Sato <user3@example.com>
+To: Kenji Suzuki <reader3@example.com>
+Cc: cc-list@example.com
+Subject: Re: Making my potato japanese capable =D
+Date: Thu, 17 Aug 2000 19:12:03 -0500
+Message-ID: <sample-japan-3@example.com>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Wow!
+I've been looking for something like user-ja for a long time... Now all I nee=
+d to do is learn some more kanji so that I can read more Japanese (high schoo=
+l/university nihongo doesn't really cut it..) dommo arigato, Taketoshi san.
+On Thu, Aug 17, 2000 at 10:59:38PM +0900, Taketoshi Sano wrote:
+> Hi!
+>
+> In <[=F0=9F=94=8E]=C2=A020000815234426.A834@magi>,
+>   on Tue, 15 Aug 2000 23:44:26 +0200,
+>     on Making my potato japanese capable =3DD,
+>  Jakub Turski <contact@example.com> wrote:
+>
+> > something  like  Japanese WordPro for win's modes: kanas/kanji, with in=
+=E3=83=A5
+> > stant conversion. I have freewnn running (what is it for), but I  cannot
+>
+>  freewnn-kserver is a conversion server for Japanese text input.  You need
+> a frontend in order to use that server.  On X11, use "kinput2-wnn".
+>
+>  kinput is an input server for X11 application, and kinput-wnn is a front
+>  end/client for the wnn jserver.
+>
+> > make anything from the docs -- it is all japanese! :( Can anyone help me
+> > with this?
+>
+> Try create another account for learning Japanese, and use user-ja-conf in
+> user-ja package.  user-ja is a configuration tool for Japanese environment,
+> and it has /usr/share/doc/user-ja/README.e.gz
+>
+> >  If there's a specific faq (should be!) on this topic, please give me an
+> > url. I'm searching for such info for a long time... and my friends  want
+> > this info too! =3DD
+>
+> As others say, http://tlug.linux.or.jp/~craigoda/writings/linux-nihongo/
+> is very useful URL.  Check it.
+>
+> Regards.
+> --
+>   Taketoshi Sano: <contact@example.com>,<contact@example.com>,<contact@exam=
+ple.com>
+>
+>
+> --
+> To UNSUBSCRIBE, email to contact@example.com
+> with a subject of "unsubscribe". Trouble? Contact contact@example.com
+>
+--
+cd /pub
+more beer

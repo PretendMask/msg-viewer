@@ -64,6 +64,21 @@ python msg_viewer_gui.py test.eml       # open one file and its siblings
 
 Only `.msg` parsing needs `extract_msg`. `.eml` and `.mai` parsing uses pure Python stdlib code.
 
+### Sample emails included in the repo
+
+No `.msg` handy? This repo ships sample mail folders you can open right away:
+
+- `mai_test_files/` – 30 synthetic `.mai` emails (multilingual subjects/senders, attachments, flag-only edge cases; all fictional `@example.com` data).
+- `msg_test_files/` – 6 small `.msg` samples (multiple recipients, encoded/weird headers, RTF, S/MIME attachment).
+- `eml_test_files/` – 54 `.eml` files across 9 languages, anonymized from public mailing-list archives (synthetic `@example.com` headers, scrubbed emails/IPs, cycled `8bit`/`base64`/`quoted-printable` encodings).
+
+```bash
+MSGViewer.exe mai_test_files
+MSGViewer.exe eml_test_files
+```
+
+See the `README.md` inside each folder for details and privacy notes.
+
 ### Build the exe yourself
 
 Double-click `build.bat` on Windows 10/11. It installs PyInstaller + `extract-msg` and builds `dist\MSGViewer.exe`.
@@ -145,6 +160,21 @@ python msg_viewer_gui.py test.eml       # 打开单个文件并列出同目录�
 
 只有 `.msg` 需要装 `extract_msg` 依赖；`.eml` 和 `.mai` 解析都是纯标准库写的。
 
+### 仓库自带测试邮件样本
+
+手头没有 `.msg` 也没关系，仓库里直接带了三组样本，clone 下来就能试：
+
+- `mai_test_files/`：30 封虚构的 `.mai` 样本（覆盖多语种主题/发件人、附件、纯标志位无附件等边界情况，收发件人全是 `@example.com` 虚构数据）。
+- `msg_test_files/`：6 个小型 `.msg` 样本（多收件人、特殊编码头部、RTF 正文、S/MIME 签名附件等）。含个人桌面截图和真实邮箱的两个大样本没有上传。
+- `eml_test_files/`：9 种语言共 54 封 `.eml`，来自公开邮件列表存档但已做脱敏（收发件人统一改成虚构 `@example.com`，删掉邮件链路头和 `Message-ID` 里的真实信息，正文里的邮箱/IP 已替换，文件名统一为 `01.eml`～`06.eml`，编码轮换 `8bit` / `base64` / `quoted-printable`）。
+
+```bash
+MSGViewer.exe mai_test_files
+MSGViewer.exe eml_test_files
+```
+
+每个样本目录里都有自己的 `README.md`，写了具体覆盖点和来源说明。
+
 ### 自己打包 exe
 
 Windows 10/11 下直接双击 `build.bat`，它会自动装 PyInstaller 和 `extract-msg`，打完放在 `dist\MSGViewer.exe`。
@@ -174,8 +204,6 @@ pyinstaller MSGViewer.spec --noconfirm --clean
 | `.eml` 解析 | 标准库 `email`（`policy.default`） |
 | `.mai`（`ANLUOMAI`）解析 | 内置二进制解析（只用 `struct`、`re`、`html`） |
 | 打包 | PyInstaller（`MSGViewer.spec` / `build.bat`） |
-
----
 
 ---
 

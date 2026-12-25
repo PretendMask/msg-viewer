@@ -6,7 +6,7 @@ dist/
 .workbuddy-ai/
 *.log
 
-# 本地测试样本（含第三方邮件存档与本地测试 PDF，不随公开仓库分发）
-eml_test_files/
-mai_test_files/
-msg_test_files/
+# 本地留存但未脱敏的第三方样本（含个人截图/邮箱或公司 PDF，不上传）
+msg_test_files/unicode.msg
+msg_test_files/test-embedded.msg
+mai_test_files/*.pdf

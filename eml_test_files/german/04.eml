@@ -1,0 +1,19 @@
+From: Lukas Weber <user4@example.com>
+To: Anna Schmidt <reader4@example.com>
+Subject: kmail und knode signieren keine Nachrichten mehr mit gnupg
+Date: Sat, 19 Jan 2002 12:11:31 -0600
+Message-ID: <sample-german-4@example.com>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Hallo,
+seit ca. 2 Wochen habe ich folgendes Problem:
+Ich kann mit kmail oder knode erstellte Nachrichten nicht mehr mit gnupg
+signieren. Die Programme fragen zwar noch das Passwort ab, aber im
+Vorschau-Fenster erscheint nur die unsignierte Originalnachricht.
+Verschlüsseln von Nachrichten funktioniert aber noch einwandfrei.
+Ich benutze Debian-unstable mit aktuellen offiziellen debian-kde-Packages
+(tägliche Updates).
+Hints anyone?
+D. Bódi

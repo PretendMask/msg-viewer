@@ -1,0 +1,52 @@
+From: Kenji Suzuki <user6@example.com>
+To: Yuki Sato <reader6@example.com>
+Cc: cc-list@example.com
+Subject: Japanese-capable Lyx
+Date: Sun, 31 Dec 2000 10:40:31 -0600
+Message-ID: <sample-japan-6@example.com>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello all,
+I am trying to install some version of Lyx that allows for Japanese text. I
+have an x86 Debian machine and the following sources.list
+deb http://http.us.debian.org/debian stable main contrib non-free
+deb http://http.us.debian.org/debian unstable main contrib non-free
+deb http://security.debian.org stable/updates main contrib non-free
+deb http://non-us.debian.org stable/non-US main contrib non-free
+deb http://non-us.debian.org unstable/non-US main contrib non-free
+deb http://www.jp.debian.org/debian-non-US stable/non-US main contrib
+non-free
+deb http://www.jp.debian.org/debian-non-US unstable/non-US main contrib
+non-free
+deb http://www.debian.or.jp/debian-jp potato-jp main contrib non-free
+I am running XFree86 version 4 (from unstable)
+1-When I try to install lyx-ja the problem I have is that lyx-ja depends on
+xpm4g. xpm4g conflicts with xlibs (note: I looked into xlibs 4.0.2-1 and it
+already provides libxpm4, I suppose this is why it conflicts). The core of
+of XFree86 depends on xlibs. Installing lyx-ja would imply uninstalling
+Xfree86 4
+2-I tried lyx-cjk that doesn't conflict with xlibs but after installation it
+doesn't run. The error message that I get is:
+lyx: hanout.c:254: choose_hangul_font_name: Assertion
+`XFontsOfFontSet(fontset, &fn_st, &fn_name) > 1' failed.
+I would appreciate your help on:
+1-Does lyx-ja really need xpm4g or is is possible to run it with xlibs
+4.0.2-1 (or greater)?
+2-Is there some way to tell lyx-cjk to ignore the problem of not having
+Hangul fonts? (better) or some specific Hangul font that I should install to
+get it running? (not so good but acceptable)
+Probably I should file a report in some BTS. For packages that are in
+debian.or.jp but not in debian.org, where should I report bugs?
+Best regards and happy new year
+Eusebio
+=E3=82=A8=E3=82=A6=E3=82=BB=E3=83=93=E3=82=AA
+=E3=81=BF=E3=81=AA=E3=81=95=E3=82=93=E3=80=81=E6=96=B0=E5=8D=83=E5=B9=B4=E7=
+=B4=80=E6=98=8E=E3=81=91=E3=81=BE=E3=81=97=E3=81=A6=E3=81=8A=E3=82=81=E3=81=
+=A7=E3=81=A8=E3=81=86=E3=81=94=E3=81=96=E3=81=84=E3=81=BE=E3=81=99=E3=80=82=
+=E3=81=93=E3=81=AE=E6=96=B0=E5=8D=83=E5=B9=B4=E7=B4=80=E3=82=82=E3=81=A9=E3=
+=81=86=E3=81=9E=E3=82=88=E3=82=8D=E3=81=97
+=E3=81=8F=E3=81=8A=E9=A1=98=E3=81=84=E3=81=97=E3=81=BE=E3=81=99=E3=80=82
+=E3=81=AF=E3=81=A4-bugfix =E3=81=8C=E3=82=93=E3=81=B0=E3=81=A3=E3=81=A6=EF=BC=
+=81

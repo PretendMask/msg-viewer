@@ -1,0 +1,37 @@
+From: Ana Silva <user1@example.com>
+To: Rafael Santos <reader1@example.com>
+Subject: Welcome to debian-user-portugese
+Date: Fri, 07 Aug 1998 07:50:01 -0000
+Message-ID: <sample-pt-1@example.com>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Good morning gentlemen,
+herewith I initialize the new mailing list called
+debian-user-portugese.
+This is the description which will be found in
+/usr/doc/debian/mailing-lists.txt:
+  contact@example.com
+      Description : This list is used to give Portuguese-speaking users
+                    of Debian subprojects (not only GNU/Linux) a forum to
+                    to some work together, ranging from internationalization
+                    to advocacy (ala debian-publicity) to translation of the
+                    website to user support (ala debian-user) and even the
+                    occasional project-internal flamewar (ala debian-devel).
+      Language    : portuguese (both European and Brazilian, and other
+                    dialects would likely be welcome)
+      Moderated   : no
+      Subscription: open
+Ciao, Hanno, one of contact@example.com
+--
+|  Hanno Wagner  | Member of the HTML Writers Guild  | Rince@IRC      |
+| Eine gewerbliche Nutzung meiner Email-Adressen ist nicht gestattet! |
+| 74 a3 53 cc 0b 19 - we did it!          |    Generation @           |
+#"Lass' ab von solch ruchlosem Treiben! Schreibe nieder Deine
+# flehentlichen Bitten, wie Dein System zu laufen habe, in ~/.bashrc und
+# an anderen wohlgefaelligen Stellen."
+# 	-- contact@example.com  (Martin Lange) in de.talk.bizarre
+--
+To UNSUBSCRIBE, email to contact@example.com
+with a subject of "unsubscribe". Trouble? Contact contact@example.com

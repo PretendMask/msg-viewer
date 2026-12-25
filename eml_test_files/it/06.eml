@@ -1,0 +1,34 @@
+From: Marco Bianchi <user6@example.com>
+To: Giulia Rossi <reader6@example.com>
+Cc: cc-list@example.com
+Subject: Re: Strana domanda... ;)))
+Date: Thu, 11 Sep 1997 20:07:55 -0000
+Message-ID: <sample-it-6@example.com>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Marco Gaiarin wrote:
+>
+> Mi servirebbe per tutt'altro, ma comunque volevo chiedere se e` un
+> programma a generare la directory binary-msdos, ovvero quella con i
+> pacchetti .deb in formato 8+3, oppure i nomi vengono accorciati
+> manualmente.
+>
+> Se esiste questo programma, dove posso reperire il sorgente?
+>
+prova a vedere se e' dpkg-scanpackages(8). questo crea il file Packages
+leggendo i file control in ogni pacchetto.
+Siccome il campo msdos-filename nel file control non c'e', suppongo sia
+dpkg-scanpackages a costruirlo.
+Non ti so dire chi crei la foresta di symlink per popolare la dir
+binary-msdos, ma penso che una perlina dovrebbe essere facile da fare.
+fab
+--
+| contact@example.com    contact@example.com    contact@example.com
+| Pluto Leader - Debian Developer & Happy Debian 1.3.1 User - vi-holic
+| 6F7267F5 fingerprint 57 16 C4 ED C9 86 40 7B 1A 69 A1 66 EC FB D2 5E
+--
+TO UNSUBSCRIBE FROM THIS MAILING LIST: e-mail the word "unsubscribe" to
+contact@example.com .
+Trouble?  e-mail to contact@example.com .

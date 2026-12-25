@@ -1,0 +1,45 @@
+From: Julien Moreau <user4@example.com>
+To: Camille Laurent <reader4@example.com>
+Subject: Re: Liste des paquets
+Date: Tue, 26 Aug 1997 15:51:40 -0000
+Message-ID: <sample-fr-4@example.com>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Salut Christophe,
+ Christophe Le Bars écrivais :
+ CM>> CLB> format STDOUT_TOP =
+ CM>> CLB> Sect   Pri Name            Version    Av Version Description
+ CM>> CLB> ======-===-===============-==========-==========-
+ CM>> CLB> =============================== ..
+ CM>>
+ CM>> Ne devrait-il pas y avoir un seul point au lieu de deux ?
+ CLB>
+ CLB> Dans mon courrier il n'y avait qu'un seul point, mais c'est un problème
+ CLB> de moulinette à mon avis... Le courrier passe par plusieurs filtres
+ CLB> qui ont certainement rajouté un point. C'est amusant parce qu'au
+ CLB> retour chez moi il y avait quatre points ;-) et non deux!
+Il m'a fallu deux heures pour trouver ça, car même avec perl en mode debug
+il ne m'annoçais pas cette erreur :(
+ CM>> CLB> while (($name, $p) = each %package) {write("STDOUT");}
+ CM>>
+ CM>> Je voudrais ajouter une évaluation entre 'version' et 'a-version', mais
+ CM>> après pas mal de manip je n'y suis pas arrivé :((
+ CM>>
+ CM>> ex:
+ CM>>
+ CM>> while (($name, $p) = each %package);
+ CM>> if($version <> $a-version) {write("STDOUT");}
+ CLB>
+ CLB> write("STDOUT") if ($p->{'version'} ne $p->{'a-version'});
+Merci encore.
+Peut-être que ce script sera dans le prochain dpkg ?
+Bye, Christophe
+*Christian*
+** Time is money
+--
+--
+TO UNSUBSCRIBE FROM THIS MAILING LIST: e-mail the word "unsubscribe" to
+contact@example.com .
+Trouble?  e-mail to contact@example.com .

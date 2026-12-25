@@ -1,0 +1,29 @@
+From: Carlos Ruiz <user6@example.com>
+To: Lucia Gomez <reader6@example.com>
+Cc: cc-list@example.com
+Subject: Re: Communicator 4.04
+Date: Tue, 21 Apr 1998 10:14:44 -0000
+Message-ID: <sample-es-6@example.com>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Juan Carlos Muro wrote:
+>
+> > PD1: De paso decidme tb si se puede cambiar el editor por defecto del elm=
+ para que no sea el vi y que sea por ejemplo el joe.
+>
+No se con elm. Con otros programas basta incluir en el profile un valor
+para la variable de entorno EDITOR, p.ej.
+export EDITOR=3Djoe
+--
+=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D
+Agust=C3=ADn Mart=C3=ADn Domingo, Dpto. de F=C3=ADsica, ETS Arquitectura Madr=
+id,
+(U. Polit=C3=A9cnica de Madrid)  tel: +34 +1-555-0100, Fax: +34 +1-555-0100,
+email:contact@example.com, http://corbu.aq.upm.es/~agmartin/welcome.html
+--
+To UNSUBSCRIBE, email to contact@example.com
+with a subject of "unsubscribe". Trouble? Contact contact@example.com

@@ -1,0 +1,21 @@
+From: Anna Schmidt <user1@example.com>
+To: Lukas Weber <reader1@example.com>
+Subject: debian woody mit mysql
+Date: Fri, 18 Jan 2002 06:28:11 -0600
+Message-ID: <sample-german-1@example.com>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+folgendes problem...
+habe mir ne debian box mit woody aufgesetzt...
+darauf läuft das aktuellste mysql
+per mysql-client kann ich auf den db-server connecten..
+ich komme aber weder
+per telnet
+noch per applikation auf den db-server
+ich benutze sämtliche defaults,
+also auch den standard port..
+ein test mit dem portscanner zeigt den mysql-port nicht an..
+aber mit dem mysql-client komme ich rauf...
+hat da jemand rat ????

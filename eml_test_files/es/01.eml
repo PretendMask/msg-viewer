@@ -1,0 +1,80 @@
+From: Lucia Gomez <user1@example.com>
+To: Carlos Ruiz <reader1@example.com>
+Subject: Re: Mensajes de error del kernel...
+Date: Tue, 21 Apr 1998 08:50:15 -0000
+Message-ID: <sample-es-1@example.com>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Ignacio Más Ivars writes:
+ > Hola a todos:
+ >
+ >     Necesito ayuda para descubrir porqué al arrancar el sistema el
+ > kernel me da los siguientes mensajes de error:
+ >
+ > SIOCSIFADDR: no such device  (o algo así...)
+ > SIOCSINETMASK: no such device.
+ > SIOCSI.... no me acuerdo del tercero...
+ >
+	Los dos primeros son claramente mensajes de "ifconfig". Este
+comando se ejecuta como parte del proceso de arranque, e inicializa el
+(los) dispositivos de red. Por ejemplo, en el caso del trasto desde el
+que estoy escribiendo, "eth0". Los motivos por los que puede fallar
+son variados. Por el mensaje, yo diría que bien no existe el
+dispositivo que le estás dando como dispositivo de red, o tienes algún
+problema serio con él (por ejemplo, no se ha cargado adecuadamente la
+biblioteca dinámica que le sa soporte).
+	Yo uso Debian-1.3.1 (osea, bo). "ifconfig" se ejecuta tal y
+como está en el script init.d/network. En él puedes ver (en mi caso):
+ifconfig lo 192.0.2.10
+route add -net 192.0.2.10
+IPADDR=192.0.2.10
+NETMASK=192.0.2.10
+NETWORK=192.0.2.10
+BROADCAST=192.0.2.10
+GATEWAY=192.0.2.10
+ifconfig eth0 ${IPADDR} netmask ${NETMASK} broadcast ${BROADCAST}
+route add -net ${NETWORK}
+[ "${GATEWAY}" ] && route add default gw ${GATEWAY} metric 1
+	Como el único sitio donde se usa "netmask" es en el segundo
+ifconfig (el de "verdad", el otro es para el dispositivo de loopback,
+que se suele usar para los mensajes que van a la propia máquina), y tú
+tienes errores con eso, supongo que tienes tarjeta de red, y por lo
+tanto el segundo "ifconfig". Asegurate de que los datos para él son
+correctos. Asegurate también de que cualquier biblioteca dinámica que
+necesite eth0 se ha cargado adecuadamente. Puedes probar todo esto
+desde la línea de comandos, no hace falta que rearranques y
+rearranques...
+	Si te puedo ayudar en algo más, dimelo...
+		Jesus.
+ > La cuestión es que llevo detrás de ello varios días y no encuentro la
+ > razón. Me he recompilado el kernel (2.0.33 de bo-updates...) un par de
+ > veces y no he conseguido nada. Suena como si se refiriera a algo de red,
+ > pero no lo encuentro. Tengo habilitado el networking y solo utilizo el
+ > ppp como módulo... La verdad es que no se porqué o de dónde sale...
+ > ¿Alguna idea?...
+ >
+ > Gracias por vuestra ayuda.
+ >
+ > --
+ > Nacho Más Ivars                         If you can keep your head when all
+ > mailto: contact@example.com             about you are losing theirs and
+ > Tfn: 970 79 31 94                       blaming it on you...
+ > P.O.Box: 13106 28080 Madrid (Spain)             (Rudyard Kipling)
+ >
+ >
+ >
+ >
+ > --
+ > To UNSUBSCRIBE, email to contact@example.com
+ > with a subject of "unsubscribe". Trouble? Contact contact@example.com
+ >
+--
+Jesus M. Gonzalez Barahona             | Grupo de Sistemas y Comunicaciones
+tel +1-555-0100, fax +1-555-0100 | Departamento de Informatica
+contact@example.com, contact@example.com | Universidad Carlos III de Madrid
+http://www.gsyc.inf.uc3m.es/~jgb       | c/ Butarque, 15, 28911 Leganes, Spain
+--
+To UNSUBSCRIBE, email to contact@example.com
+with a subject of "unsubscribe". Trouble? Contact contact@example.com

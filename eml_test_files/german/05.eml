@@ -1,0 +1,17 @@
+From: Anna Schmidt <user5@example.com>
+To: Lukas Weber <reader5@example.com>
+Subject: kmail und knode signieren keine Nachrichten mehr mit gnupg
+Date: Sun, 20 Jan 2002 16:25:46 -0600
+Message-ID: <sample-german-5@example.com>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: base64
+MIME-Version: 1.0
+
+SGFsbG8sDQpzZWl0IGNhLiAyIFdvY2hlbiBoYWJlIGljaCBmb2xnZW5kZXMgUHJvYmxlbToNCklj
+aCBrYW5uIG1pdCBrbWFpbCBvZGVyIGtub2RlIGVyc3RlbGx0ZSBOYWNocmljaHRlbiBuaWNodCBt
+ZWhyIG1pdCBnbnVwZw0Kc2lnbmllcmVuLiBEaWUgUHJvZ3JhbW1lIGZyYWdlbiB6d2FyIG5vY2gg
+ZGFzIFBhc3N3b3J0IGFiLCBhYmVyIGltDQpWb3JzY2hhdS1GZW5zdGVyIGVyc2NoZWludCBudXIg
+ZGllIHVuc2lnbmllcnRlIE9yaWdpbmFsbmFjaHJpY2h0Lg0KVmVyc2NobMO8c3NlbG4gdm9uIE5h
+Y2hyaWNodGVuIGZ1bmt0aW9uaWVydCBhYmVyIG5vY2ggZWlud2FuZGZyZWkuDQpJY2ggYmVudXR6
+ZSBEZWJpYW4tdW5zdGFibGUgbWl0IGFrdHVlbGxlbiBvZmZpemllbGxlbiBkZWJpYW4ta2RlLVBh
+Y2thZ2VzDQoodMOkZ2xpY2hlIFVwZGF0ZXMpLg0KSGludHMgYW55b25lPw0KRC4gQsOzZGkNCg==

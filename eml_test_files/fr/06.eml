@@ -1,0 +1,37 @@
+From: Julien Moreau <user6@example.com>
+To: Camille Laurent <reader6@example.com>
+Cc: cc-list@example.com
+Subject: [Q] Probleme d'initialisation ??
+Date: Wed, 27 Aug 1997 21:22:13 -0000
+Message-ID: <sample-fr-6@example.com>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Philippe  Bouige writes:
+ > Bonjour,
+ >
+ > 1) le premier concernne l'affichage qui se met automatiquement en 80x30 au
+ > lieu de 80x24 comment changer cela ? (voir ci-dessous le message que j'obt=
+iens
+jette un oeil dans /etc/rc.boot/svgatextmode. Si le fichier
+/etc/svgamode existe, il est suppos=C3=A9 contenir le mode vid=C3=A9o =C3=A0
+utiliser. Si tu n'en veux pas, enl=C3=A8ve /etc/svgamode.
+Note: il sera sans doute restaur=C3=A9 =C3=A0 la prochaine mise =C3=A0 jour..=
+. =C3=A0
+tester !
+ >  a l'initialisation)... dans le meme ordre d'idee comment changer la polic=
+e de
+ >  caracteres a l'affichage ?
+Tu peux ajouter un fichier dans /etc/rc.boot pour faire =C3=A7a. J'ai
+commenc=C3=A9 =C3=A0 en faire un pour le package kbd (qui contient setfont),
+mais il n'est pas encore parfait... =C3=A0 toi de voir si tu tentes ou si
+tu attends :)
+--
+Yann Dirson <contact@example.com>
+alt-email:<contact@example.com>
+http://monge.univ-mlv.fr/~dirson
+--
+TO UNSUBSCRIBE FROM THIS MAILING LIST: e-mail the word "unsubscribe" to
+contact@example.com .
+Trouble?  e-mail to contact@example.com .

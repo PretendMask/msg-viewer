@@ -1,0 +1,30 @@
+From: =?utf-8?b?0JDQvdC90LAg0JjQstCw0L3QvtCy0LA=?= <user1@example.com>
+To: =?utf-8?b?0JjQstCw0L0g0J/QtdGC0YDQvtCy?= <reader1@example.com>
+Subject: Re: =?utf-8?b?0KTRgNCw0LPQvNC10L3RgtC40YDQvtCy0LDQvdC40LUg0LTQuNGB?=
+ =?utf-8?b?0YLRgNC40LHRg9GC0LjQstCwKA==?= Re: regular expressions.)
+Date: Thu, 21 Oct 1999 05:01:21 -0000
+Message-ID: <sample-russian-1@example.com>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Artem Chuprina wrote:
+> On Wed, 20 Oct 1999, Sergey Golod wrote:
+>
+> > > > у gmt 90% объема - это данные. Помимо всего необходимо разбивать на код/данные для его
+> > > > работы.
+> > >
+> > > Ну и что. Эти данные, между прочим, являются существенной частью пакета,
+> > > как и в других приведенных ниже примерах (sound fonts, textures). Без них
+> > > большого толку в пакете нет.
+> >
+> > Так я не против данных, только они должны лежать отдельно от кода. И
+> > тот кто использует эти данные, может выкачивать их отдельно. А
+> > заливать в основное дерево по 75Мб - это немного неприлично ;-).
+>
+> Так если, как сказано тут, этот код без этих данных практически не имеет
+> смысла, то если уж не класть, то и код тоже.
+в принципе автор дистрибутива согласен с этой точкой зрения, и поэтому он попросил удалить свой
+пакет из дистрибутива на неопрделенное время.
+--
+ wbr, Sergey Golod.     email: contact@example.com

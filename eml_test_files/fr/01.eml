@@ -1,0 +1,28 @@
+From: Camille Laurent <user1@example.com>
+To: Julien Moreau <reader1@example.com>
+Subject: Re: Liste des paquets
+Date: Sat, 23 Aug 1997 06:40:22 -0000
+Message-ID: <sample-fr-1@example.com>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Salut Christophe,
+ Christophe Le Bars écrivais :
+ CLB> Ah oui, c'est un peu plus compliqué...
+ CLB>
+ CLB> Mais ce n'est pas trop compliqué ;-) , il faut juste travailler un
+ CLB> peu soi-même... Un petit coup de Perl sur /var/lib/dpkg/available
+ CLB> et /var/lib/dpkg/status suffit...
+J'ai résolu mon problème :)
+En partie :(
+Il y a dftp qui fait ce que je veux, mais ce n'ai pas tellement propre, je
+suis obligé d'installer un FTP en local, mais bon c'est écrit en Perl et en
+bidouillant les sources ...
+Bye, Christophe
+*Christian*
+--
+--
+TO UNSUBSCRIBE FROM THIS MAILING LIST: e-mail the word "unsubscribe" to
+contact@example.com .
+Trouble?  e-mail to contact@example.com .

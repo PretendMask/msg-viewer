@@ -1,0 +1,36 @@
+From: =?utf-8?b?0JjQstCw0L0g0J/QtdGC0YDQvtCy?= <user4@example.com>
+To: =?utf-8?b?0JDQvdC90LAg0JjQstCw0L3QvtCy0LA=?= <reader4@example.com>
+Subject: Re: kmod
+Date: Mon, 25 Oct 1999 14:59:17 -0000
+Message-ID: <sample-russian-4@example.com>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+On Mon, 25 Oct 1999, Andrey Ivaschenko wrote:
+> From: Andrey Ivaschenko <contact@example.com>
+> Subject: kmod
+> X-Mailer: Mutt 0.95.3i
+>
+> Привет. Вот в slink при пользовании ядра 2.2.x надо
+> отказаться от kerneld, как и  в других дистрибутах
+> на данном ядре. В общем есть файл /etc/cron.d/modutils
+> , который решает вопрос с модулями, при условии
+> что есть файл /proc/modules. Но с другой стороны
+> есть /etc/init.d/modutils, который смотрит на наличие
+> /proc/sys/kernel/modprobe. В общем ВОПРОС: Как правильно
+> останавливать kerneld, если из-под рута не проходят
+> рекомендации из /usr/src/linux/Documentation/kmod.txt?
+>
+> bee:~# echo "/sbin/modprobe" > /proc/sys/kernel/modprobe
+> su: /proc/sys/kernel/modprobe: No such file or directory
+Ядро собери с поддержкой Kernel module loader. И все произойдет
+автомагически. Даже в hamm. Что-то ни разу мне не приходилось задумываться
+над этим вопросом. Просто собирал 2.2.х ядро и в hamm и в slink,
+грузил его, получал сообнение от /etc/init.d/modutils
+"This kernel has kmod. kerneld is not needed" и спокойно работал.
+--------------------------------------------------
+Victor Wagner			contact@example.com
+Programmer			Office:7-(095)-203-51-19
+Institute for Commerce 		Home: 7-(095)-135-46-61
+Engineering                     http://www.ice.ru/~vitus
