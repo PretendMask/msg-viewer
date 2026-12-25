@@ -38,7 +38,7 @@ It is written in plain Python and tkinter, with a small footprint and zero netwo
 
 ### Quick start (no Python needed)
 
-Download `MSGViewer.exe` from the GitHub **Releases** page (or grab the latest build after running `build.bat`).
+Download **[MSGViewer.exe](https://github.com/PretendMask/msg-viewer/releases/latest/download/MSGViewer.exe)** (or browse the [Releases page](https://github.com/PretendMask/msg-viewer/releases/latest)). You can also run `build.bat` to build it yourself.
 
 - **Double-click it** — the main window opens right away. If there are `.msg` / `.eml` / `.mai` files in the exe's folder (or subfolders), they show up in the left list automatically. If the folder is empty, no problem, the app still opens normally.
 - **Load files inside the app**:
@@ -119,7 +119,7 @@ Keywords: msg viewer, outlook msg reader without outlook, eml viewer windows, ma
 
 ### 快速上手（不用装 Python）
 
-从 GitHub **Releases** 页面下载 `MSGViewer.exe`（或者自己跑下面的 `build.bat` 生成）。
+直接下载 **[MSGViewer.exe](https://github.com/PretendMask/msg-viewer/releases/latest/download/MSGViewer.exe)**（或去 [Releases 页面](https://github.com/PretendMask/msg-viewer/releases/latest) 看看），也可以自己跑下面的 `build.bat` 生成。
 
 - **直接双击 `MSGViewer.exe`** 就能进主界面：如果 exe 所在目录（含子文件夹）里有邮件，会自动列在左侧；目录里一个邮件都没有，也会正常打开主界面，点按钮再选文件就行。
 - **在界面里打开邮件**（左上角两个按钮）：
