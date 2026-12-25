@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.workbuddy-ai/
+*.log
+
+# 本地测试样本（含第三方邮件存档与本地测试 PDF，不随公开仓库分发）
+eml_test_files/
+mai_test_files/
+msg_test_files/
